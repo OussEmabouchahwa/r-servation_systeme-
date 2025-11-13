@@ -35,7 +35,7 @@ public class ReservationResource {
 	/**
 	 * Get reservation status
 	 * 
-	 * @param roomId
+	 * @param id
 	 * @return
 	 */
 	@GetMapping(path = "{id}", produces = MediaType.APPLICATION_JSON_VALUE)
@@ -57,7 +57,7 @@ public class ReservationResource {
 	/**
 	 * Modify existing reservation
 	 * 
-	 * @param roomId
+	 * @param id
 	 * @param reservation
 	 * @return
 	 */
@@ -69,7 +69,7 @@ public class ReservationResource {
 	/**
 	 * Delete a reservation
 	 * 
-	 * @param roomId
+	 * @param id
 	 * @return
 	 */
 	@DeleteMapping(path = "{id}")
